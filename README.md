@@ -6,8 +6,8 @@
 
 | Файл | Для чого |
 |---|---|
-| [Ukrainizator-Drunken-Goddess-Reflux.zip](Ukrainizator-Drunken-Goddess-Reflux.zip) | автоматичне встановлення (інсталятор) |
-| [Ukrainizator-Drunken-Goddess-Reflux-manual.zip](Ukrainizator-Drunken-Goddess-Reflux-manual.zip) | ручне встановлення |
+| [Ukrainizator-Drunken-Goddess-Reflux.zip](https://github.com/demiurge868-wq/Ukrainizator-Drunken-Goddess-Reflux/raw/main/Ukrainizator-Drunken-Goddess-Reflux.zip) | автоматичне встановлення (інсталятор) |
+| [Ukrainizator-Drunken-Goddess-Reflux-manual.zip](https://github.com/demiurge868-wq/Ukrainizator-Drunken-Goddess-Reflux/raw/main/Ukrainizator-Drunken-Goddess-Reflux-manual.zip) | ручне встановлення |
 
 ## Що перекладено
 
